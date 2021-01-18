@@ -6,7 +6,7 @@
 
 3. [Team Member Hongbin Liu](https://github.com/alelima07/IT115-wiki/wiki/Team-Member-Hongbin-Liu)
 
-4. Team Member Shinyoung Jun
+4. [Team Member Shinyoung Jun](https://github.com/alelima07/IT115-wiki/wiki/Team-Member-Shinyoung-Jun)
 
 5. Team Member John E Jacobsen
 
