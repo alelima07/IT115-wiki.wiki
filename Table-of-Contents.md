@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. [Team Member Alessandra Souza Lima](https://github.com/alelima07/IT115-wiki/wiki/Team-Member-Alessandra-Lima)
+1. [What is Artificial Intelligence?](https://github.com/alelima07/IT115-wiki/wiki/What-is-Artificial-Intelligence%3F)
 
 2. [Team Member Ahmed M Ismail](https://github.com/alelima07/IT115-wiki/wiki/Team-Member-Ahmed-M-Ismail)
 
