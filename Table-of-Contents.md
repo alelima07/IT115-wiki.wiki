@@ -8,6 +8,6 @@
 
 4. [Team Member Shinyoung Jun](https://github.com/alelima07/IT115-wiki/wiki/Team-Member-Shinyoung-Jun)
 
-5. Team Member John E Jacobsen
+5. [Team Member John E Jacobsen](https://github.com/alelima07/IT115-wiki/wiki/Team-Member-John-E-Jacobsen)
 
 6. Team Member Josie E Cheung
