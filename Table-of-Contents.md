@@ -4,7 +4,7 @@
 
 2. [Team Member Ahmed M Ismail](https://github.com/alelima07/IT115-wiki/wiki/TOPIC-of-Team-Member-Ahmed-M-Ismail)
 
-3. Team Member Hongbin Liu
+3. [Team Member Hongbin Liu](https://github.com/alelima07/IT115-wiki/wiki/Team-Member-Hongbin-Liu)
 
 4. Team Member Shinyoung Jun
 
