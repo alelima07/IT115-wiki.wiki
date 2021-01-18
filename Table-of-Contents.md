@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. Team Member Alessandra Souza Lima
+1. [Team Member Alessandra Souza Lima](https://github.com/alelima07/IT115-wiki/wiki/TOPIC-of-Team-Member-Alessandra)
 
 2. Team Member Ahmed M Ismail
 
