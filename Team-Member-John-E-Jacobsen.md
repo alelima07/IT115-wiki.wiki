@@ -6,9 +6,12 @@ We have some idea of what researchers, engineers, and developers mean when they 
 
 Some progress has been made towards answering this question. In May 1997, a computer built by IBM beat world chess champion [Gary Kasparov](https://www.scientificamerican.com/article/20-years-after-deep-blue-how-ai-has-advanced-since-conquering-chess/). Similarly, we will likely see within our lifetimes self driving cars, trucks, and drones which not only match the safety records of human drivers, but may even surpass them.
 
-But are these feats, impressive as they are, the same as "intelligence?" Well, that depends on what we mean by the word. According to the definition given above, it does. But in contexts outside the field of AI, it has been used to refer to a much broader range of capacities (the capacity to reason, to build arguments, to make inferences from evidence), as well as a wider breadth of activities (including so called "emotional intelligence", as in empathizing, or knowing whether something is funny, whether or not it's a joke).
+But are these feats, impressive as they are, the same as human intelligence? In the definition given above, human intelligence and artificial intelligence are presented as identical, or at least "consistent." Some researchers in the field of robotics and artificial intelligence more or less state this outright: "if the nervous system obeys the laws of physics and chemistry, which we have every reason to suppose it does, then.... we... ought to be able to reproduce the behavior of the nervous system with some physical device."
 
-Often, in common usage, what we lay-people think of as "artificial intelligence" 
+In contexts outside the field of AI, however, specifically in philosophy, the question of how AI and human intelligence compare is still the subject of debate. 
+
+
+The American philosopher [Hubert Dreyfus](https://en.wikipedia.org/wiki/Hubert_Dreyfus) is... In his view, 
 
 
 
