@@ -12,7 +12,7 @@ In contexts outside the field of AI, however, specifically in philosophy, the qu
 
 Specifically, Dreyfus questioned the assumptions that 1. the brain was similar to a computer in that it processed "information in discrete operations by way of some biological equivalent of on/off switches;" 2. that the mind could "be viewed as a device operating on bits of information according to formal rules;" 3. that "all knowledge can be formalized;" and finally that 4. "the world consists of independent facts that can be represented by independent symbols."
 
-Linguist and Philosopher Noam Chomsky of MIT likewise casts doubt on the idea that machines can approach human intelligence, at least anytime soon, for the simple reason that we don't yet even really understand what human intelligence is. In fact, given the current state of cognitive and neuro science - we don't yet even posses a full map of the brain, though this may soon change - even this seemingly obvious phenomenon remains speculative.
+Linguist and Philosopher Noam Chomsky of MIT likewise casts doubt on the idea that machines can approach human intelligence, at least anytime soon, for the simple reason that we don't yet really understand what human intelligence is. In fact, given the current state of cognitive and neuro science - where we don't yet posses even a single full map of the human brain - this seemingly obvious phenomenon remains speculative.
 
 
 [Table of Contents](https://github.com/alelima07/IT115-wiki/wiki/Table-of-Contents)
