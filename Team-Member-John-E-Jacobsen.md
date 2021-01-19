@@ -8,14 +8,11 @@ Some progress has been made towards answering this question. In May 1997, a comp
 
 But are these feats, impressive as they are, the same as human intelligence? In the definition given above, human intelligence and artificial intelligence are presented as identical, or at least "consistent." Some researchers in the field of robotics and artificial intelligence more or less state this outright: "if the nervous system obeys the laws of physics and chemistry, which we have every reason to suppose it does, then.... we... ought to be able to reproduce the behavior of the nervous system with some physical device."
 
-In contexts outside the field of AI, however, specifically in philosophy, the question of how AI and human intelligence compare is still the subject of debate. 
+In contexts outside the field of AI, however, specifically in philosophy, the question of how AI and human intelligence compare is still the subject of debate. The American philosopher [Hubert Dreyfus](https://en.wikipedia.org/wiki/Hubert_Dreyfus), for example, came to some prominence in the 1970's upon publishing two books, _Alchemy and AI_, and _What Computers Can't Do_, both of which questioned the optimism of AI researchers and programmers. 
 
+Specifically, Dreyfus questioned the assumptions that 1. the brain was similar to a computer in that it processed "information in discrete operations by way of some biological equivalent of on/off switches;" 2. that the mind could "be viewed as a device operating on bits of information according to formal rules;" 3. that "all knowledge can be formalized;" and finally that 4. "the world consists of independent facts that can be represented by independent symbols."
 
-The American philosopher [Hubert Dreyfus](https://en.wikipedia.org/wiki/Hubert_Dreyfus) is... In his view, 
-
-
-
-
+Linguist and Philosopher Noam Chomsky of MIT likewise casts doubt on the idea that machines can approach human intelligence, at least anytime soon, for the simple reason that we don't yet even really understand what human intelligence is. In fact, given the current state of cognitive and neuro science - we don't yet even posses a full map of the brain, though this may soon change - even this seemingly obvious phenomenon remains speculative.
 
 
 [Table of Contents](https://github.com/alelima07/IT115-wiki/wiki/Table-of-Contents)
