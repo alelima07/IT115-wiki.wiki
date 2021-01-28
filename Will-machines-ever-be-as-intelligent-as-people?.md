@@ -1,4 +1,4 @@
-# # Will machines ever be as intelligent as people?
+## Will machines ever be as intelligent as people?
 
 ### by: Team Member John E Jacobsen
 
