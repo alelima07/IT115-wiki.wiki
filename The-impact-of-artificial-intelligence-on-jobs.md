@@ -8,10 +8,6 @@ Some companies will also lay off workers as artificial intelligence emerges and 
 
 In the long run, we will witness certain roles and jobs becoming less and less relevant, and finally obsolete. But, in most cases, Artificial Intelligence will have a supportive role to humans — empowering the human factor to perform better in handling complex and critical situations that require judgment and creative thinking. In parallel, there would be numerous new roles and specialties with a focus on technology and science. For example, there will be needs for highly skilled professionals to oversee or manage or coordinate the training of complex Artificial Intelligence systems; to ensure their integrity, security, objectivity, and proper use. Under certain assumptions, and following the initial disruption due to technological unemployment, the AI revolution will lead to a new era of prosperity, creativeness, and well-being. Humans will no more need to perform routine, limited value, jobs. The workforce and the underlying employment models will move from long-term, full-time employment agreements, to flexible, selective premium services offerings. (George Krasadakis. para14)
 
-***
-Works Cited 
-> George, Krasadakis. “[Artificial Intelligence: The Impact on Employment and the Workforce](https://medium.com/innovation-machine/artificial-intelligence-3c6d80072416)” [medium.com](https://medium.com/), 17 Jan 2018.
-
 [Table of Contents](https://github.com/alelima07/IT115-wiki/wiki/Table-of-Contents)
 
 [Home](https://github.com/alelima07/IT115-wiki/wiki)
