@@ -4,7 +4,7 @@
 
 2. [Team Member Ahmed M Ismail](https://github.com/alelima07/IT115-wiki/wiki/Team-Member-Ahmed-M-Ismail)
 
-3. [Team Member Hongbin Liu](https://github.com/alelima07/IT115-wiki/wiki/Team-Member-Hongbin-Liu)
+3. [Team Member Hongbin Liu](https://github.com/alelima07/IT115-wiki/wiki/The-impact-of-artificial-intelligence-on-jobs)
 
 4. [Limitations of Artificial Intelligence](https://github.com/alelima07/IT115-wiki/wiki/Limitations-of-artificial-intelligence)
 
