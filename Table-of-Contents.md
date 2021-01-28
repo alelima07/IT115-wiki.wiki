@@ -10,4 +10,4 @@
 
 5. [Will machines ever be as intelligent as people by John E Jacobsen](https://github.com/alelima07/IT115-wiki/wiki/Will-machines-ever-be-as-intelligent-as-people%3F)
 
-6. [Team Member Josie E Cheung](https://github.com/alelima07/IT115-wiki/wiki/The-History-of-Artificial-Intelligence)
+6. [The History of Artificial Intelligence by Josie E Cheung](https://github.com/alelima07/IT115-wiki/wiki/The-History-of-Artificial-Intelligence)
