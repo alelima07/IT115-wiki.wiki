@@ -8,6 +8,6 @@
 
 4. [Limitations of Artificial Intelligence](https://github.com/alelima07/IT115-wiki/wiki/Limitations-of-artificial-intelligence)
 
-5. [Team Member John E Jacobsen](https://github.com/alelima07/IT115-wiki/wiki/Team-Member-John-E-Jacobsen)
+5. [Team Member John E Jacobsen](https://github.com/alelima07/IT115-wiki/wiki/Will-machines-ever-be-as-intelligent-as-people%3F)
 
 6. [Team Member Josie E Cheung](https://github.com/alelima07/IT115-wiki/wiki/The-History-of-Artificial-Intelligence)
