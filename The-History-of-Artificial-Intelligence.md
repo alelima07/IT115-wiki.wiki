@@ -1,4 +1,4 @@
-# # The History of Artificial Intelligence
+## The History of Artificial Intelligence
 
 
 ### by: Team Member Josie E Cheung
