@@ -1,10 +1,10 @@
 # Table of Contents
 
-1. [What is Artificial Intelligence?](https://github.com/alelima07/IT115-wiki/wiki/What-is-Artificial-Intelligence%3F)
+1. [What is Artificial Intelligence? by Alessandra](https://github.com/alelima07/IT115-wiki/wiki/What-is-Artificial-Intelligence%3F)
 
 2. [Team Member Ahmed M Ismail](https://github.com/alelima07/IT115-wiki/wiki/Team-Member-Ahmed-M-Ismail)
 
-3. [Team Member Hongbin Liu](https://github.com/alelima07/IT115-wiki/wiki/The-impact-of-artificial-intelligence-on-jobs)
+3. [The impact of artificial intelligence on jobs by Hongbin Liu](https://github.com/alelima07/IT115-wiki/wiki/The-impact-of-artificial-intelligence-on-jobs)
 
 4. [Limitations of Artificial Intelligence](https://github.com/alelima07/IT115-wiki/wiki/Limitations-of-artificial-intelligence)
 
