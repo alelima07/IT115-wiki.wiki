@@ -6,7 +6,7 @@
 
 3. [The impact of artificial intelligence on jobs by Hongbin Liu](https://github.com/alelima07/IT115-wiki/wiki/The-impact-of-artificial-intelligence-on-jobs)
 
-4. [Limitations of Artificial Intelligence](https://github.com/alelima07/IT115-wiki/wiki/Limitations-of-artificial-intelligence)
+4. [Limitations of Artificial Intelligence by Shinyoung Jun](https://github.com/alelima07/IT115-wiki/wiki/Limitations-of-artificial-intelligence)
 
 5. [Team Member John E Jacobsen](https://github.com/alelima07/IT115-wiki/wiki/Will-machines-ever-be-as-intelligent-as-people%3F)
 
