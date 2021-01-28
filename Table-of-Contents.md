@@ -6,7 +6,7 @@
 
 3. [Team Member Hongbin Liu](https://github.com/alelima07/IT115-wiki/wiki/Team-Member-Hongbin-Liu)
 
-4. [Limitations of Artificial Intelligence](https://github.com/alelima07/IT115-wiki/wiki/Team-Member-Shinyoung-Jun)
+4. [Limitations of Artificial Intelligence](https://github.com/alelima07/IT115-wiki/wiki/Limitations-of-artificial-intelligence)
 
 5. [Team Member John E Jacobsen](https://github.com/alelima07/IT115-wiki/wiki/Team-Member-John-E-Jacobsen)
 
